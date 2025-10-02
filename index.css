@@ -1,0 +1,56 @@
+body {
+	display: flex;
+	justify-content: center;
+	flex-direction: column;
+	align-items: center;
+	height: 100vh;
+	background-color: #ecf2f8;
+	margin-top: 0;
+}
+
+.card {
+	display: flex;
+	justify-content: center;
+	background-color: white;
+	width: max-content;
+	gap: 20px;
+}
+.ligne {
+	display: flex;
+}
+.colone {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+}
+.trois {
+	margin: 0;
+}
+
+h1,
+p {
+	color: #48556a;
+}
+
+.pp,
+#pp {
+	color: #6e8098;
+}
+
+.image {
+	height: 100%;
+	object-fit: cover;
+}
+* {
+	margin: 0;
+}
+.margin,
+#margin {
+	margin-bottom: 30px;
+}
+.droit {
+	padding: 12px;
+}
+.imd {
+	justify-self: end;
+}
